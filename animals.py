@@ -9,14 +9,13 @@ def bark():
     print("woof")
     print("woof")
 
+def multiply(a, b):
+    return a * b
+
 def meow():
     print("meow")
 
 # This part runs when you do: python animals.py
 if __name__ == "__main__":
-    print("Dog barks 3 times:")
-    bark_times(3)
-    print("Dog wags tail 2 times:")
-    wag_tail(2)
-    print("Dog barks 5 times:")
-    bark_times(5)
+        print("3 * 4 =", multiply(3, 4))
+        print("10 * 10 =", multiply(10, 10))
